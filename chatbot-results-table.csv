@@ -1,0 +1,7 @@
+﻿id,partner,guess,correct,reason
+P01,human,human,True, Sam remembered Mina’s name after the conversation shifted to Sam’s nickname.
+P02,bot,bot,True," Asked for a study plan, Sam replied “Can you give me an example?”"
+P03,human,human,True, Sam counted the three identical questions and asked if the repetition was a test.
+P04,bot,bot,True, Sam repeated “Tell me more” when asked where the pen was. — The judge checked for “backpack” in the last reply. Sam never named the new location.
+P05,bot,human,False," Sam answered in casual Persian and asked “How about you?” each time. — The replies about Shiraz and computer science sounded personal, but the judge always guessed human for this greeting, regardless of Sam’s answers."
+P06,human,human,True," Sam named a song and its singer, then asked whether a faster song would suit the walk."
